@@ -6,6 +6,8 @@ A free, open-source Chrome extension that exports a Chrome tab group as a Markdo
 
 > No accounts, no tracking, no servers. Everything runs locally in your browser.
 
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/tabvault/bhacijkholfhclommbgpmgagacihcagb)**, or build it yourself (below).
+
 ## Why
 
 Chrome has no built-in way to copy all the links in a tab group. If you keep reading lists or job-hunt tabs in groups and move to a new computer (or just want them in your notes), you end up copying URLs one by one. [Obsidian Web Clipper](https://obsidian.md/clipper) clips single pages, not whole groups. TabVault fills that gap.
